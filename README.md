@@ -15,7 +15,17 @@ The complete project files, including the Power BI report (`.pbix`) and CSV data
 [**Download Airbnb Project Files – Google Drive**](https://drive.google.com/drive/folders/1VsMJ3MFQSV8dMVfCmTrChbYXBvuLhR4F?usp=sharing)
 
 ## Dashboard Preview
-Screenshots of the dashboard will be added here.
+![Airbnb Dashboard 1](Screenshot%202026-09-21%20194028.png)
+
+![Airbnb Dashboard 2](Screenshot%202026-09-21%20194052.png)
+
+![Airbnb Dashboard 3](Screenshot%202026-09-21%20194105.png)
+
+![Airbnb Dashboard 4](Screenshot%202026-09-21%20200418.png)
+
+![Airbnb Dashboard 5](Screenshot%202026-09-21%20200443.png)
+
+![Airbnb Dashboard 6](Screenshot%202026-09-21%20200519.png)
 
 ## Author
 **Sushant Singh**
